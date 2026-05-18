@@ -3,7 +3,6 @@ Much of this project was done on the cloud via Terra.bio (Firecloud v2)
 workflows or Google VMs. As such, if you need access to the Terra workspaces, 
 please email twood@broadinstitute.org.
 
-
 User Warning: Many of the bash scripts used to train and
 evaluate the models use nohup commands - if your CPU is not able to tolerate
 the amount of jobs, consider modifying your local version to serially run the models.
